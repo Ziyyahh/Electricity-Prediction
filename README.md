@@ -1,4 +1,4 @@
-# Electricity Consumption Prediction — Ontario Buildings
+# Electricity Consumption Prediction - Ontario Buildings
 
 ## Overview
 A machine learning project predicting monthly electricity consumption 
@@ -8,7 +8,7 @@ build a model accurate enough to support data-driven energy
 management decisions.
 
 ## Dataset
-- **Source:** ENERGY STAR Portfolio Manager — Ontario open data
+- **Source:** ENERGY STAR Portfolio Manager - Ontario open data
 - **Scope:** 17,720 property-month observations across Ontario buildings
 - **Files:** Property characteristics, meter records, monthly energy 
   readings, space-use allocations
